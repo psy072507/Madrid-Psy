@@ -1,19 +1,17 @@
+
 <?php
 
 use Illuminate\Support\Facades\Route;
-use  App\Http\Controllers\TestController;
+use App\Http\Controllers\TestController;
 
-Route::get('/', [TestController::class, 'home'])
-->name('Home');
+// Home Page
+Route::get('/', [TestController::class, 'home'])->name('home');
 
+// About Us Page
+Route::get('/about', [TestController::class, 'aboutUs'])->name('about');
 
-Route::get('/', [TestController::class, 'AboutUs'])
-->name('AboutUs');
+// Contact Us Page
+Route::get('/contact', [TestController::class, 'contactUs'])->name('contact');
 
-
-Route::get('/', [TestController::class, 'ContactUs'])
-->name('ContactUs');
-
-
-Route::get('/', [TestController::class, 'Login'])
-->name('Login');
+// Login Page
+Route::get('/login', [TestController::class, 'login'])->name('login');
